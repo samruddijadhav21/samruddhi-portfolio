@@ -64,8 +64,8 @@ form.addEventListener("submit", (event) => {
   }
 
   // Replace this address with your own email before publishing.
-  const recipient = "samruddhijadhav587@gamil.com";
-  if (recipient === "samruddhijadhav587@gamil.com") {
+  const recipient = "samruddhijadhav587@gmail.com";
+  if (recipient === "samruddhijadhav587@gmail.com") {
     status.style.color = "#9a6530";
     status.textContent = "Validation successful! Add your email in script.js to enable sending.";
     return;
